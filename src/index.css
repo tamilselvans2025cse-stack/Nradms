@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: #F6F3EB;
+  color: #1F2A1D;
+  font-family: 'Work Sans', sans-serif;
+}
+
+.font-display { font-family: 'Fraunces', serif; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #AFC99A; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.grain-bg {
+  background-image: radial-gradient(circle at 1px 1px, rgba(31,42,29,0.05) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-rise { animation: rise 0.4s ease-out both; }
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade { animation: fadeIn 0.25s ease-out both; }
+
+.leaflet-container { font-family: 'Work Sans', sans-serif; border-radius: 12px; }
